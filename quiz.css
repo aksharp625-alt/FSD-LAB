@@ -1,0 +1,42 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+}
+
+.quiz-container {
+    width: 400px;
+    margin: 50px auto;
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 0 10px gray;
+}
+
+#timer {
+    font-size: 20px;
+    color: red;
+    margin-bottom: 20px;
+}
+
+.option {
+    display: block;
+    width: 90%;
+    margin: 10px auto;
+    padding: 10px;
+    cursor: pointer;
+}
+
+.option:hover {
+    background-color: lightblue;
+}
+
+button {
+    padding: 10px 20px;
+    margin-top: 15px;
+    cursor: pointer;
+}
+
+.hide {
+    display: none;
+}
